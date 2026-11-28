@@ -1,5 +1,5 @@
 // Assemble a standalone local copy. The input HTML is read as plain text.
-async function read(path, binary=false) {
+async function fetchAsset(path, binary=false) {
   const res=await fetch(new URL(path,import.meta.url));
   if(!res.ok) throw Error('연동 자료를 불러오지 못했습니다.');
   return binary?res.arrayBuffer():res.text();
@@ -14,7 +14,7 @@ function insert(html,anchor,prefix) {
   if(at<0 || html.indexOf(anchor,at+1)!==-1) throw Error('이 빌더 버전의 보유 캐릭터 창을 찾지 못했습니다. README의 모듈 연동 방법을 확인하세요.');
   return html.slice(0,at)+prefix+'\n'+html.slice(at);
 }
-export async function patchBuilder(html) {
+export async function patchBuilder(html, read=fetchAsset) {
   const [grid,match,meta,bits,styles,panel,logic,css,importer]=await Promise.all([
     read('../lib/grid.js'),read('../lib/match.js'),read('../data/fingerprints.json'),
     read('../data/fingerprints.bin',true),read('../data/styles.json'),read('panel.html'),read('panel.js'),read('panel.css'),read('../lib/import.js')

@@ -8,9 +8,9 @@ JSON에는 판독한 보유 스타일(`inven`)과 완료된 성도각성(`staral
 
 ## 어나더에덴 빌더
 
-[빌더의 보유 캐릭터 창](https://ggobugithesquirtle.github.io/ae-style-import/builder.html)에서 AE Check JSON을 붙여넣거나 스크린샷을 올리세요. 목록에서 반영할 스타일을 선택할 수 있습니다.
+[어나더에덴 빌더 열기](https://ggobugithesquirtle.github.io/ae-style-import/builder.html) → **보유 캐릭터**에서 AE Check JSON을 붙여넣거나 스타일 스크린샷을 올리세요. 목록에서 반영할 스타일을 선택할 수 있습니다.
 
-공개 실행본 [builder.html](builder.html)은 빌더의 보유 목록과 스탯 계산을 담은 단일 HTML입니다. 파일을 내려받아 오프라인으로도 열 수 있습니다. 연동된 빌더 HTML을 갱신한 뒤 `python scripts/build_roster.py <연동된 HTML 경로>`를 실행하면 같은 파일을 다시 생성합니다.
+공개 실행본 [builder.html](builder.html)은 원본 빌더에 가져오기 기능을 추가한 단일 HTML입니다. 파일을 내려받아 오프라인으로도 열 수 있습니다. 원본 HTML에서 다시 만들려면 저장소 루트에서 `node scripts/build_builder.mjs "빌더 원본.html"`을 실행하세요. 빌더에 표시된 계산 공식과 장비 데이터 출처는 카페 딩님의 AE 대미지 계산기 v4.016입니다.
 
 ## 원작자용 모듈
 
