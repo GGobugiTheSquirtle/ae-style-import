@@ -42,7 +42,7 @@ export async function patchBuilder(html) {
     const at=html.indexOf('// 2026-11-28  보유 캐릭터 창의 AE Check'), tail=html.indexOf('\n})();',at);
     if(at<end || tail<at)throw Error('기존 보유 목록 연동 코드를 찾지 못했습니다.');
     const result=html.slice(0,start)+worker+html.slice(end,at)+panelCode.trimEnd()+html.slice(tail+'\n})();'.length);
-    const begin=result.indexOf('<details id="aeImport">'),finish=result.indexOf('</details>',begin);
+    const begin=result.indexOf('<details id="aeImport"'),finish=result.indexOf('</details>',begin);
     if(begin<0||finish<begin)throw Error('가져오기 창을 찾지 못했습니다.');
     return result.slice(0,begin)+panel.trimEnd()+result.slice(finish+'</details>'.length);
   }

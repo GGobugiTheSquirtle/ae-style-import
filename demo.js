@@ -19,10 +19,6 @@ function collect(cells, owned, awakened) {
       else unresolved++;
       continue;
     }
-    if (style.shared && !cell.awakened && !cell.fiveStars && !cell.cap) {
-      unresolved++;
-      continue;
-    }
     owned.add(cell.id);
     if (lower !== undefined) owned.add(lower);
     if (cell.awakened) awakened.add(30000 + cell.id);
@@ -103,14 +99,3 @@ get('save').onclick = () => {
   link.click();
   setTimeout(() => URL.revokeObjectURL(url), 30000);
 };
-if (location.protocol === 'file:' && !get('builderLink').hasAttribute('href')) {
-  const connection = document.createElement('script');
-  connection.src = './local-connection.js';
-  connection.onload = () => {
-    if (window.AE_LOCAL_BUILDER) {
-      get('builderLink').href = window.AE_LOCAL_BUILDER;
-      get('builderLink').hidden = false;
-    }
-  };
-  document.head.append(connection);
-}
