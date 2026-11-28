@@ -100,3 +100,13 @@ footer{font-size:13px;
 }
 
 button:not(:disabled):active,.button:active{background:var(--accent);color:var(--white)}
+
+#photoStatus:empty,#boardNote:empty{display:none}
+#photoStatus{color:var(--accent);font-weight:600}
+#rows:not(:empty){margin-bottom:12px}
+#roster select{max-width:100%;padding:8px;color:var(--ink);background:var(--surface);border:1px solid var(--muted);border-radius:4px}
+#charTitle{margin:20px 0 0}
+#stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+#stats div{padding:8px 12px;background:var(--surface)}
+#stats dt{font-size:13px;color:var(--muted)}
+#stats dd{font-size:20px;font-weight:bold;margin:0}
