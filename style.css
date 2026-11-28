@@ -1,0 +1,100 @@
+/* Hallmark · 인쇄 도감의 종이색과 짙은 청록색을 따른 도구 화면 */
+:root{--paper:#f7f5ef;
+  --ink:#182c2b;
+  --muted:#455c59;
+  --accent:#185e55;
+  --line:#bfc9be;
+  --surface:#fffefa;
+  --white:#fff;
+  --sans:"Malgun Gothic",system-ui,sans-serif;
+  --serif:Georgia,"Batang",serif}
+
+*{box-sizing:border-box}
+html,body{overflow-x:clip}
+body{margin:0;
+  background:var(--paper);
+  font:16px/1.58 var(--sans);
+  color:var(--ink)}
+main{max-width:920px;
+  margin:auto;
+  padding:42px 24px}
+header{border-bottom:3px solid var(--accent);
+  padding-bottom:20px}
+h1,h2{font-family:var(--serif);
+  overflow-wrap:break-word;
+  min-width:0;
+  line-height:1.15}
+h1{font-size:clamp(32px,6vw,54px);
+  margin:0}
+h2{font-size:23px;
+  margin:0 0 12px}
+p{color:var(--muted);
+  margin:10px 0 16px}
+section{padding:25px 0;
+  border-bottom:1px solid var(--line)}
+.columns{display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:32px}
+.crop{height:145px;
+  overflow:hidden;
+  border-radius:3px;
+  margin-bottom:12px}
+.preview{display:block;
+  width:185%;
+  max-width:none;
+  height:100%;
+  margin-left:-85%;
+  object-fit:cover;
+  object-position:right 48%}
+.actions{display:flex;
+  gap:8px;
+  align-items:center;
+  flex-wrap:wrap}
+button,.button{position:relative;
+  display:inline-block;
+  font:600 14px/1.3 var(--sans);
+  color:var(--accent);
+  border:1px solid var(--accent);
+  padding:10px 14px;
+  background:var(--surface);
+  border-radius:4px;
+  cursor:pointer}
+.primary{color:var(--white);
+  background:var(--accent)}
+.button input{position:absolute;
+  inset:0;
+  width:100%;
+  opacity:0;
+  cursor:pointer}
+textarea{display:block;
+  width:100%;
+  min-height:108px;
+  padding:12px;
+  border:1px solid var(--line);
+  border-radius:4px;
+  background:var(--surface);
+  color:var(--ink);
+  margin-bottom:12px}
+a{color:var(--accent)}
+:focus-visible,.button:focus-within{outline:3px solid var(--accent);
+  outline-offset:3px}
+button:disabled{opacity:.55;
+  cursor:default}
+[hidden]{display:none!important}
+#rows{display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));
+  max-height:360px;
+  overflow:auto}
+#rows label{display:flex;
+  align-items:center;
+  gap:6px;
+  padding:6px}
+#rows small{color:var(--muted)}
+#save{margin-top:12px}
+footer{font-size:13px;
+  color:var(--muted);
+  padding:20px 0}
+@media(max-width:640px){main{padding:28px 17px}
+.columns{grid-template-columns:minmax(0,1fr);
+  gap:0}
+}

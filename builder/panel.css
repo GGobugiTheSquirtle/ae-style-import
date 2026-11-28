@@ -1,0 +1,16 @@
+
+#ownModal .own-card { grid-template-rows:auto auto auto auto auto minmax(0,1fr); overflow:auto; }
+#aeImport { min-width:0; font-size:13px; }
+#aeImport > summary { color:var(--accent); cursor:pointer; padding:5px 0; font-weight:600; }
+.ae-import-body { display:grid; gap:7px; max-height:38vh; overflow:auto; padding:6px 4px 6px 0; }
+.ae-import-body p { margin:0; }
+#aeText { width:100%; box-sizing:border-box; min-height:46px; font:inherit; color:inherit; background:var(--panel); border:1px solid var(--line); border-radius:5px; padding:6px; }
+.ae-import-actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+.ae-file { position:relative; overflow:hidden; }
+.ae-file input { position:absolute; inset:0; opacity:0; width:100%; cursor:pointer; }
+.ae-file:focus-within { outline:2px solid var(--accent); }
+#aeReview:not(:empty) { border:1px solid var(--line); padding:4px 8px; }
+#aeReview label { display:flex; flex-wrap:wrap; align-items:center; gap:5px; padding:3px 0; }
+#aeReview small { color:var(--muted); overflow-wrap:anywhere; }
+#aeMerge { margin-top:6px; }
+#aeImport [hidden] { display:none!important; }

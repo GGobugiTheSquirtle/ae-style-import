@@ -1,0 +1,21 @@
+<details id="aeImport">
+  <summary>AE Check JSON · 스타일 스크린샷 가져오기</summary>
+  <div class="ae-import-body">
+    <label for="aeText">AE Check 저장 데이터</label>
+    <textarea id="aeText" rows="2" spellcheck="false" placeholder="설정에서 복사한 JSON 붙여넣기"></textarea>
+    <div class="ae-import-actions">
+      <button class="btn" type="button" id="aeParse">JSON 확인</button>
+      <label class="btn ae-file">JSON 파일 선택<input id="aeJsonFile" type="file" accept=".json,application/json"></label>
+    </div>
+    <p class="hint">JSON은 보유 스타일과 성도각성 3점을 반영합니다. 천명은 기존 값이 있으면 이어 쓰고 처음 등록하는 캐릭터는 0으로 시작합니다.</p>
+    <div class="ae-import-actions">
+      <label class="btn ae-file">스타일 스크린샷 선택<input id="aeImages" type="file" multiple accept="image/*"></label>
+      <button class="btn" type="button" id="aeStop" hidden>판독 중지</button>
+    </div>
+    <p class="hint">메뉴 → 기록 → 스타일 화면을 여러 장 선택할 수 있습니다. 사진은 기기 안에서 읽습니다. 초상화가 같은 ★4·★5 노멀은 ★5 보유 여부를 확인해 체크하세요.</p>
+    <div class="hint" id="aeImportStatus" role="status"></div>
+    <div id="aeReview"></div>
+
+  </div>
+  <button class="btn solid" type="button" id="aeMerge" hidden></button>
+</details>

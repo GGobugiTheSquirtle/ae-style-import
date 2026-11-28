@@ -1,0 +1,3558 @@
+{
+ "1": {
+  "name": "베이나",
+  "style": "☆4",
+  "key": null,
+  "group": 2,
+  "shared": false
+ },
+ "2": {
+  "name": "베이나",
+  "style": "NS",
+  "key": "베이나",
+  "group": 2,
+  "shared": true
+ },
+ "3": {
+  "name": "베이나",
+  "style": "AS",
+  "key": "베이나AS",
+  "group": 3,
+  "shared": false
+ },
+ "4": {
+  "name": "마리엘",
+  "style": "☆4",
+  "key": null,
+  "group": 5,
+  "shared": false
+ },
+ "5": {
+  "name": "마리엘",
+  "style": "NS",
+  "key": "마리엘",
+  "group": 5,
+  "shared": true
+ },
+ "6": {
+  "name": "마리엘",
+  "style": "AS",
+  "key": "마리엘AS",
+  "group": 6,
+  "shared": false
+ },
+ "7": {
+  "name": "마이티",
+  "style": "☆4",
+  "key": null,
+  "group": 8,
+  "shared": false
+ },
+ "8": {
+  "name": "마이티",
+  "style": "NS",
+  "key": "마이티",
+  "group": 8,
+  "shared": true
+ },
+ "9": {
+  "name": "마이티",
+  "style": "AS",
+  "key": "마이티AS",
+  "group": 9,
+  "shared": false
+ },
+ "10": {
+  "name": "투바",
+  "style": "☆4",
+  "key": null,
+  "group": 11,
+  "shared": false
+ },
+ "11": {
+  "name": "투바",
+  "style": "NS",
+  "key": "투바",
+  "group": 11,
+  "shared": true
+ },
+ "12": {
+  "name": "투바",
+  "style": "AS",
+  "key": "투바AS",
+  "group": 12,
+  "shared": false
+ },
+ "13": {
+  "name": "보라 의상의 창술사",
+  "style": "NS",
+  "key": "보라 의상의 창술사",
+  "group": 13,
+  "shared": false
+ },
+ "14": {
+  "name": "비베트",
+  "style": "☆4",
+  "key": null,
+  "group": 15,
+  "shared": false
+ },
+ "15": {
+  "name": "비베트",
+  "style": "NS",
+  "key": "비베트",
+  "group": 15,
+  "shared": true
+ },
+ "16": {
+  "name": "가리유",
+  "style": "☆4",
+  "key": null,
+  "group": 17,
+  "shared": false
+ },
+ "17": {
+  "name": "가리유",
+  "style": "NS",
+  "key": "가리유",
+  "group": 17,
+  "shared": true
+ },
+ "18": {
+  "name": "가리유",
+  "style": "AS",
+  "key": "가리유AS",
+  "group": 18,
+  "shared": false
+ },
+ "19": {
+  "name": "세빈",
+  "style": "☆4",
+  "key": null,
+  "group": 20,
+  "shared": false
+ },
+ "20": {
+  "name": "세빈",
+  "style": "NS",
+  "key": "세빈",
+  "group": 20,
+  "shared": true
+ },
+ "21": {
+  "name": "유나",
+  "style": "☆4",
+  "key": null,
+  "group": 22,
+  "shared": false
+ },
+ "22": {
+  "name": "유나",
+  "style": "NS",
+  "key": "유나",
+  "group": 22,
+  "shared": true
+ },
+ "23": {
+  "name": "유나",
+  "style": "AS",
+  "key": "유나AS",
+  "group": 23,
+  "shared": false
+ },
+ "24": {
+  "name": "멜로디",
+  "style": "☆4",
+  "key": null,
+  "group": 25,
+  "shared": false
+ },
+ "25": {
+  "name": "멜로디",
+  "style": "NS",
+  "key": "멜로디",
+  "group": 25,
+  "shared": true
+ },
+ "26": {
+  "name": "라디카",
+  "style": "☆4",
+  "key": null,
+  "group": 27,
+  "shared": false
+ },
+ "27": {
+  "name": "라디카",
+  "style": "NS",
+  "key": "라디카",
+  "group": 27,
+  "shared": true
+ },
+ "28": {
+  "name": "라디카",
+  "style": "AS",
+  "key": "라디카AS",
+  "group": 28,
+  "shared": false
+ },
+ "29": {
+  "name": "치요",
+  "style": "☆4",
+  "key": null,
+  "group": 29,
+  "shared": false
+ },
+ "30": {
+  "name": "치요",
+  "style": "AS",
+  "key": "치요AS",
+  "group": 30,
+  "shared": false
+ },
+ "31": {
+  "name": "레비아",
+  "style": "NS",
+  "key": "레비아",
+  "group": 31,
+  "shared": false
+ },
+ "32": {
+  "name": "레비아",
+  "style": "AS",
+  "key": "레비아AS",
+  "group": 32,
+  "shared": false
+ },
+ "33": {
+  "name": "뮬루스",
+  "style": "☆4",
+  "key": null,
+  "group": 34,
+  "shared": false
+ },
+ "34": {
+  "name": "뮬루스",
+  "style": "NS",
+  "key": "뮬루스",
+  "group": 34,
+  "shared": true
+ },
+ "35": {
+  "name": "뮬루스",
+  "style": "AS",
+  "key": "뮬루스AS",
+  "group": 35,
+  "shared": false
+ },
+ "36": {
+  "name": "사키",
+  "style": "☆4",
+  "key": null,
+  "group": 36,
+  "shared": false
+ },
+ "37": {
+  "name": "사키",
+  "style": "AS",
+  "key": "사키AS",
+  "group": 37,
+  "shared": false
+ },
+ "38": {
+  "name": "로제타",
+  "style": "☆4",
+  "key": null,
+  "group": 39,
+  "shared": false
+ },
+ "39": {
+  "name": "로제타",
+  "style": "NS",
+  "key": "로제타",
+  "group": 39,
+  "shared": true
+ },
+ "40": {
+  "name": "로제타",
+  "style": "AS",
+  "key": "로제타AS",
+  "group": 40,
+  "shared": false
+ },
+ "41": {
+  "name": "듀나리스",
+  "style": "☆4",
+  "key": null,
+  "group": 42,
+  "shared": false
+ },
+ "42": {
+  "name": "듀나리스",
+  "style": "NS",
+  "key": "듀나리스",
+  "group": 42,
+  "shared": true
+ },
+ "43": {
+  "name": "듀나리스",
+  "style": "AS",
+  "key": "듀나리스AS",
+  "group": 43,
+  "shared": false
+ },
+ "44": {
+  "name": "클라르테",
+  "style": "☆4",
+  "key": null,
+  "group": 45,
+  "shared": false
+ },
+ "45": {
+  "name": "클라르테",
+  "style": "NS",
+  "key": "클라르테",
+  "group": 45,
+  "shared": true
+ },
+ "46": {
+  "name": "클라르테",
+  "style": "AS",
+  "key": "클라르테AS",
+  "group": 46,
+  "shared": false
+ },
+ "47": {
+  "name": "플람라피스",
+  "style": "☆4",
+  "key": null,
+  "group": 48,
+  "shared": false
+ },
+ "48": {
+  "name": "플람라피스",
+  "style": "NS",
+  "key": "플람라피스",
+  "group": 48,
+  "shared": true
+ },
+ "49": {
+  "name": "에바",
+  "style": "☆4",
+  "key": null,
+  "group": 50,
+  "shared": false
+ },
+ "50": {
+  "name": "에바",
+  "style": "NS",
+  "key": "에바",
+  "group": 50,
+  "shared": true
+ },
+ "51": {
+  "name": "마유",
+  "style": "NS",
+  "key": "마유",
+  "group": 51,
+  "shared": false
+ },
+ "52": {
+  "name": "아나벨",
+  "style": "☆4",
+  "key": null,
+  "group": 53,
+  "shared": false
+ },
+ "53": {
+  "name": "아나벨",
+  "style": "NS",
+  "key": "아나벨",
+  "group": 53,
+  "shared": true
+ },
+ "54": {
+  "name": "아나벨",
+  "style": "AS",
+  "key": "아나벨AS",
+  "group": 54,
+  "shared": false
+ },
+ "55": {
+  "name": "루이나",
+  "style": "☆4",
+  "key": null,
+  "group": 55,
+  "shared": false
+ },
+ "56": {
+  "name": "루이나",
+  "style": "AS",
+  "key": "루이나AS",
+  "group": 56,
+  "shared": false
+ },
+ "57": {
+  "name": "미유",
+  "style": "☆4",
+  "key": null,
+  "group": 58,
+  "shared": false
+ },
+ "58": {
+  "name": "미유",
+  "style": "NS",
+  "key": "미유",
+  "group": 58,
+  "shared": true
+ },
+ "59": {
+  "name": "미유",
+  "style": "AS",
+  "key": "미유AS",
+  "group": 59,
+  "shared": false
+ },
+ "60": {
+  "name": "미유",
+  "style": "ES",
+  "key": "미유ES",
+  "group": 60,
+  "shared": false
+ },
+ "61": {
+  "name": "디아드라",
+  "style": "☆4",
+  "key": null,
+  "group": 62,
+  "shared": false
+ },
+ "62": {
+  "name": "디아드라",
+  "style": "NS",
+  "key": "디아드라",
+  "group": 62,
+  "shared": true
+ },
+ "63": {
+  "name": "셰이네",
+  "style": "☆4",
+  "key": null,
+  "group": 64,
+  "shared": false
+ },
+ "64": {
+  "name": "셰이네",
+  "style": "NS",
+  "key": "셰이네",
+  "group": 64,
+  "shared": true
+ },
+ "65": {
+  "name": "셰이네",
+  "style": "AS",
+  "key": "셰이네AS",
+  "group": 65,
+  "shared": false
+ },
+ "66": {
+  "name": "섀넌",
+  "style": "☆4",
+  "key": null,
+  "group": 67,
+  "shared": false
+ },
+ "67": {
+  "name": "섀넌",
+  "style": "NS",
+  "key": "섀넌",
+  "group": 67,
+  "shared": true
+ },
+ "68": {
+  "name": "섀넌",
+  "style": "AS",
+  "key": "섀넌AS",
+  "group": 68,
+  "shared": false
+ },
+ "69": {
+  "name": "신시아",
+  "style": "☆4",
+  "key": null,
+  "group": 70,
+  "shared": false
+ },
+ "70": {
+  "name": "신시아",
+  "style": "NS",
+  "key": "신시아",
+  "group": 70,
+  "shared": true
+ },
+ "71": {
+  "name": "라디아스",
+  "style": "☆4",
+  "key": null,
+  "group": 72,
+  "shared": false
+ },
+ "72": {
+  "name": "라디아스",
+  "style": "NS",
+  "key": "라디아스",
+  "group": 72,
+  "shared": true
+ },
+ "73": {
+  "name": "틸릴",
+  "style": "☆4",
+  "key": null,
+  "group": 74,
+  "shared": false
+ },
+ "74": {
+  "name": "틸릴",
+  "style": "NS",
+  "key": "틸릴",
+  "group": 74,
+  "shared": true
+ },
+ "75": {
+  "name": "틸릴",
+  "style": "AS",
+  "key": "틸릴AS",
+  "group": 75,
+  "shared": false
+ },
+ "76": {
+  "name": "아자미",
+  "style": "☆4",
+  "key": null,
+  "group": 77,
+  "shared": false
+ },
+ "77": {
+  "name": "아자미",
+  "style": "NS",
+  "key": "아자미",
+  "group": 77,
+  "shared": true
+ },
+ "78": {
+  "name": "니케",
+  "style": "☆4",
+  "key": null,
+  "group": 78,
+  "shared": false
+ },
+ "79": {
+  "name": "니케",
+  "style": "AS",
+  "key": "니케AS",
+  "group": 79,
+  "shared": false
+ },
+ "80": {
+  "name": "시온",
+  "style": "☆4",
+  "key": null,
+  "group": 81,
+  "shared": false
+ },
+ "81": {
+  "name": "시온",
+  "style": "NS",
+  "key": "시온",
+  "group": 81,
+  "shared": true
+ },
+ "82": {
+  "name": "시온",
+  "style": "AS",
+  "key": "시온AS",
+  "group": 82,
+  "shared": false
+ },
+ "83": {
+  "name": "오토하",
+  "style": "☆4",
+  "key": null,
+  "group": 83,
+  "shared": false
+ },
+ "84": {
+  "name": "오토하",
+  "style": "AS",
+  "key": "오토하AS",
+  "group": 84,
+  "shared": false
+ },
+ "85": {
+  "name": "아카네",
+  "style": "☆4",
+  "key": null,
+  "group": 431,
+  "shared": false
+ },
+ "86": {
+  "name": "아카네",
+  "style": "AS",
+  "key": "아카네AS",
+  "group": 86,
+  "shared": false
+ },
+ "87": {
+  "name": "이스카",
+  "style": "☆4",
+  "key": null,
+  "group": 88,
+  "shared": false
+ },
+ "88": {
+  "name": "이스카",
+  "style": "NS",
+  "key": "이스카",
+  "group": 88,
+  "shared": true
+ },
+ "89": {
+  "name": "이스카",
+  "style": "AS",
+  "key": "이스카AS",
+  "group": 89,
+  "shared": false
+ },
+ "90": {
+  "name": "이스카",
+  "style": "ES",
+  "key": "이스카ES",
+  "group": 90,
+  "shared": false
+ },
+ "91": {
+  "name": "검은 옷의 칼잡이",
+  "style": "NS",
+  "key": "검은 옷의 칼잡이",
+  "group": 91,
+  "shared": false
+ },
+ "92": {
+  "name": "츠키하",
+  "style": "☆4",
+  "key": null,
+  "group": 93,
+  "shared": false
+ },
+ "93": {
+  "name": "츠키하",
+  "style": "NS",
+  "key": "츠키하",
+  "group": 93,
+  "shared": true
+ },
+ "94": {
+  "name": "츠키하",
+  "style": "AS",
+  "key": "츠키하AS",
+  "group": 94,
+  "shared": false
+ },
+ "95": {
+  "name": "츠키하",
+  "style": "ES",
+  "key": "츠키하ES",
+  "group": 95,
+  "shared": false
+ },
+ "96": {
+  "name": "엘가",
+  "style": "☆4",
+  "key": null,
+  "group": 97,
+  "shared": false
+ },
+ "97": {
+  "name": "엘가",
+  "style": "NS",
+  "key": "엘가",
+  "group": 97,
+  "shared": true
+ },
+ "98": {
+  "name": "엘가",
+  "style": "AS",
+  "key": "엘가AS",
+  "group": 98,
+  "shared": false
+ },
+ "99": {
+  "name": "시구레",
+  "style": "☆4",
+  "key": null,
+  "group": 100,
+  "shared": false
+ },
+ "100": {
+  "name": "시구레",
+  "style": "NS",
+  "key": "시구레",
+  "group": 100,
+  "shared": true
+ },
+ "101": {
+  "name": "시구레",
+  "style": "AS",
+  "key": "시구레AS",
+  "group": 101,
+  "shared": false
+ },
+ "102": {
+  "name": "빅트",
+  "style": "☆4",
+  "key": null,
+  "group": 103,
+  "shared": false
+ },
+ "103": {
+  "name": "빅트",
+  "style": "NS",
+  "key": "빅트",
+  "group": 103,
+  "shared": true
+ },
+ "104": {
+  "name": "빅트",
+  "style": "AS",
+  "key": "빅트AS",
+  "group": 104,
+  "shared": false
+ },
+ "105": {
+  "name": "히이나",
+  "style": "☆4",
+  "key": null,
+  "group": 106,
+  "shared": false
+ },
+ "106": {
+  "name": "히이나",
+  "style": "NS",
+  "key": "히이나",
+  "group": 106,
+  "shared": true
+ },
+ "107": {
+  "name": "멜리사",
+  "style": "☆4",
+  "key": null,
+  "group": 108,
+  "shared": false
+ },
+ "108": {
+  "name": "멜리사",
+  "style": "NS",
+  "key": "멜리사",
+  "group": 108,
+  "shared": true
+ },
+ "109": {
+  "name": "큐리오",
+  "style": "☆4",
+  "key": null,
+  "group": 110,
+  "shared": false
+ },
+ "110": {
+  "name": "큐리오",
+  "style": "NS",
+  "key": "큐리오",
+  "group": 110,
+  "shared": true
+ },
+ "111": {
+  "name": "나기",
+  "style": "☆4",
+  "key": null,
+  "group": 112,
+  "shared": false
+ },
+ "112": {
+  "name": "나기",
+  "style": "NS",
+  "key": "나기",
+  "group": 112,
+  "shared": true
+ },
+ "113": {
+  "name": "나기",
+  "style": "AS",
+  "key": "나기AS",
+  "group": 113,
+  "shared": false
+ },
+ "114": {
+  "name": "나기",
+  "style": "ES",
+  "key": "나기ES",
+  "group": 114,
+  "shared": false
+ },
+ "115": {
+  "name": "렌리",
+  "style": "☆4",
+  "key": null,
+  "group": 116,
+  "shared": false
+ },
+ "116": {
+  "name": "렌리",
+  "style": "NS",
+  "key": "렌리",
+  "group": 116,
+  "shared": true
+ },
+ "117": {
+  "name": "렌리",
+  "style": "AS",
+  "key": "렌리AS",
+  "group": 117,
+  "shared": false
+ },
+ "118": {
+  "name": "이루루",
+  "style": "☆4",
+  "key": null,
+  "group": 119,
+  "shared": false
+ },
+ "119": {
+  "name": "이루루",
+  "style": "NS",
+  "key": "이루루",
+  "group": 119,
+  "shared": true
+ },
+ "120": {
+  "name": "이루루",
+  "style": "AS",
+  "key": "이루루AS",
+  "group": 120,
+  "shared": false
+ },
+ "121": {
+  "name": "필로",
+  "style": "☆4",
+  "key": null,
+  "group": 122,
+  "shared": false
+ },
+ "122": {
+  "name": "필로",
+  "style": "NS",
+  "key": "필로",
+  "group": 122,
+  "shared": true
+ },
+ "123": {
+  "name": "필로",
+  "style": "AS",
+  "key": "필로AS",
+  "group": 123,
+  "shared": false
+ },
+ "124": {
+  "name": "키쿄",
+  "style": "☆4",
+  "key": null,
+  "group": 125,
+  "shared": false
+ },
+ "125": {
+  "name": "키쿄",
+  "style": "NS",
+  "key": "키쿄",
+  "group": 125,
+  "shared": true
+ },
+ "126": {
+  "name": "키쿄",
+  "style": "AS",
+  "key": "키쿄AS",
+  "group": 126,
+  "shared": false
+ },
+ "127": {
+  "name": "제빌로",
+  "style": "☆4",
+  "key": null,
+  "group": 128,
+  "shared": false
+ },
+ "128": {
+  "name": "제빌로",
+  "style": "NS",
+  "key": "제빌로",
+  "group": 128,
+  "shared": true
+ },
+ "129": {
+  "name": "제빌로",
+  "style": "AS",
+  "key": "제빌로AS",
+  "group": 129,
+  "shared": false
+ },
+ "130": {
+  "name": "네코코",
+  "style": "☆4",
+  "key": null,
+  "group": 131,
+  "shared": false
+ },
+ "131": {
+  "name": "네코코",
+  "style": "NS",
+  "key": "네코코",
+  "group": 131,
+  "shared": true
+ },
+ "132": {
+  "name": "오를레아",
+  "style": "☆4",
+  "key": null,
+  "group": 133,
+  "shared": false
+ },
+ "133": {
+  "name": "오를레아",
+  "style": "NS",
+  "key": "오를레아",
+  "group": 133,
+  "shared": true
+ },
+ "134": {
+  "name": "수제트",
+  "style": "☆4",
+  "key": null,
+  "group": 135,
+  "shared": false
+ },
+ "135": {
+  "name": "수제트",
+  "style": "NS",
+  "key": "수제트",
+  "group": 135,
+  "shared": true
+ },
+ "136": {
+  "name": "수제트",
+  "style": "AS",
+  "key": "수제트AS",
+  "group": 136,
+  "shared": false
+ },
+ "137": {
+  "name": "수제트",
+  "style": "ES",
+  "key": "수제트ES",
+  "group": 137,
+  "shared": false
+ },
+ "138": {
+  "name": "푸른 빛의 낫잡이",
+  "style": "NS",
+  "key": "푸른 빛의 낫잡이",
+  "group": 138,
+  "shared": false
+ },
+ "139": {
+  "name": "포란",
+  "style": "☆4",
+  "key": null,
+  "group": 139,
+  "shared": false
+ },
+ "140": {
+  "name": "포란",
+  "style": "AS",
+  "key": "포란AS",
+  "group": 140,
+  "shared": false
+ },
+ "141": {
+  "name": "제이드",
+  "style": "☆4",
+  "key": null,
+  "group": 142,
+  "shared": false
+ },
+ "142": {
+  "name": "제이드",
+  "style": "NS",
+  "key": "제이드",
+  "group": 142,
+  "shared": true
+ },
+ "143": {
+  "name": "시에라",
+  "style": "☆4",
+  "key": null,
+  "group": 143,
+  "shared": false
+ },
+ "144": {
+  "name": "시에라",
+  "style": "AS",
+  "key": "시에라AS",
+  "group": 144,
+  "shared": false
+ },
+ "145": {
+  "name": "세티",
+  "style": "☆4",
+  "key": null,
+  "group": 146,
+  "shared": false
+ },
+ "146": {
+  "name": "세티",
+  "style": "NS",
+  "key": "세티",
+  "group": 146,
+  "shared": true
+ },
+ "147": {
+  "name": "세티",
+  "style": "AS",
+  "key": "세티AS",
+  "group": 147,
+  "shared": false
+ },
+ "148": {
+  "name": "베르트랑",
+  "style": "☆4",
+  "key": null,
+  "group": 149,
+  "shared": false
+ },
+ "149": {
+  "name": "베르트랑",
+  "style": "NS",
+  "key": "베르트랑",
+  "group": 149,
+  "shared": true
+ },
+ "150": {
+  "name": "베르트랑",
+  "style": "AS",
+  "key": "베르트랑AS",
+  "group": 150,
+  "shared": false
+ },
+ "151": {
+  "name": "히스메나",
+  "style": "☆4",
+  "key": null,
+  "group": 152,
+  "shared": false
+ },
+ "152": {
+  "name": "히스메나",
+  "style": "NS",
+  "key": "히스메나",
+  "group": 152,
+  "shared": true
+ },
+ "153": {
+  "name": "히스메나",
+  "style": "AS",
+  "key": "히스메나AS",
+  "group": 153,
+  "shared": false
+ },
+ "154": {
+  "name": "티라미수",
+  "style": "☆4",
+  "key": null,
+  "group": 155,
+  "shared": false
+ },
+ "155": {
+  "name": "티라미수",
+  "style": "NS",
+  "key": "티라미수",
+  "group": 155,
+  "shared": true
+ },
+ "156": {
+  "name": "티라미수",
+  "style": "AS",
+  "key": "티라미수AS",
+  "group": 156,
+  "shared": false
+ },
+ "157": {
+  "name": "미르샤",
+  "style": "☆4",
+  "key": null,
+  "group": 158,
+  "shared": false
+ },
+ "158": {
+  "name": "미르샤",
+  "style": "NS",
+  "key": "미르샤",
+  "group": 158,
+  "shared": true
+ },
+ "159": {
+  "name": "미르샤",
+  "style": "AS",
+  "key": "미르샤AS",
+  "group": 159,
+  "shared": false
+ },
+ "160": {
+  "name": "이벨라",
+  "style": "☆4",
+  "key": null,
+  "group": 161,
+  "shared": false
+ },
+ "161": {
+  "name": "이벨라",
+  "style": "NS",
+  "key": "이벨라",
+  "group": 161,
+  "shared": true
+ },
+ "162": {
+  "name": "가람배럴",
+  "style": "☆4",
+  "key": null,
+  "group": 163,
+  "shared": false
+ },
+ "163": {
+  "name": "가람배럴",
+  "style": "NS",
+  "key": "가람배럴",
+  "group": 163,
+  "shared": true
+ },
+ "164": {
+  "name": "시엘",
+  "style": "☆4",
+  "key": null,
+  "group": 165,
+  "shared": false
+ },
+ "165": {
+  "name": "시엘",
+  "style": "NS",
+  "key": "시엘",
+  "group": 165,
+  "shared": true
+ },
+ "166": {
+  "name": "시엘",
+  "style": "AS",
+  "key": "시엘AS",
+  "group": 166,
+  "shared": false
+ },
+ "167": {
+  "name": "라클레어",
+  "style": "☆4",
+  "key": null,
+  "group": 168,
+  "shared": false
+ },
+ "168": {
+  "name": "라클레어",
+  "style": "NS",
+  "key": "라클레어",
+  "group": 168,
+  "shared": true
+ },
+ "169": {
+  "name": "라클레어",
+  "style": "AS",
+  "key": "라클레어AS",
+  "group": 169,
+  "shared": false
+ },
+ "170": {
+  "name": "클로드",
+  "style": "☆4",
+  "key": null,
+  "group": 171,
+  "shared": false
+ },
+ "171": {
+  "name": "클로드",
+  "style": "NS",
+  "key": "클로드",
+  "group": 171,
+  "shared": true
+ },
+ "172": {
+  "name": "클로드",
+  "style": "AS",
+  "key": "클로드AS",
+  "group": 172,
+  "shared": false
+ },
+ "173": {
+  "name": "호오즈키",
+  "style": "☆4",
+  "key": null,
+  "group": 174,
+  "shared": false
+ },
+ "174": {
+  "name": "호오즈키",
+  "style": "NS",
+  "key": "호오즈키",
+  "group": 174,
+  "shared": true
+ },
+ "175": {
+  "name": "호오즈키",
+  "style": "AS",
+  "key": "호오즈키AS",
+  "group": 175,
+  "shared": false
+ },
+ "176": {
+  "name": "마나",
+  "style": "NS",
+  "key": "마나",
+  "group": 176,
+  "shared": false
+ },
+ "177": {
+  "name": "프레메아",
+  "style": "☆4",
+  "key": null,
+  "group": 178,
+  "shared": false
+ },
+ "178": {
+  "name": "프레메아",
+  "style": "NS",
+  "key": "프레메아",
+  "group": 178,
+  "shared": true
+ },
+ "179": {
+  "name": "은빛을 휘감은 번개술사",
+  "style": "NS",
+  "key": "은빛을 휘감은 번개술사",
+  "group": 179,
+  "shared": false
+ },
+ "180": {
+  "name": "미스트레아",
+  "style": "☆4",
+  "key": null,
+  "group": 181,
+  "shared": false
+ },
+ "181": {
+  "name": "미스트레아",
+  "style": "NS",
+  "key": "미스트레아",
+  "group": 181,
+  "shared": true
+ },
+ "182": {
+  "name": "미스트레아",
+  "style": "AS",
+  "key": "미스트레아AS",
+  "group": 182,
+  "shared": false
+ },
+ "183": {
+  "name": "유키노",
+  "style": "☆4",
+  "key": null,
+  "group": 184,
+  "shared": false
+ },
+ "184": {
+  "name": "유키노",
+  "style": "NS",
+  "key": "유키노",
+  "group": 184,
+  "shared": true
+ },
+ "185": {
+  "name": "피치카",
+  "style": "☆4",
+  "key": null,
+  "group": 186,
+  "shared": false
+ },
+ "186": {
+  "name": "피치카",
+  "style": "NS",
+  "key": "피치카",
+  "group": 186,
+  "shared": true
+ },
+ "187": {
+  "name": "로키드",
+  "style": "☆4",
+  "key": null,
+  "group": 188,
+  "shared": false
+ },
+ "188": {
+  "name": "로키드",
+  "style": "NS",
+  "key": "로키드",
+  "group": 188,
+  "shared": true
+ },
+ "189": {
+  "name": "로키드",
+  "style": "AS",
+  "key": "로키드AS",
+  "group": 189,
+  "shared": false
+ },
+ "190": {
+  "name": "셀리느",
+  "style": "☆4",
+  "key": null,
+  "group": 191,
+  "shared": false
+ },
+ "191": {
+  "name": "셀리느",
+  "style": "NS",
+  "key": "셀리느",
+  "group": 191,
+  "shared": true
+ },
+ "192": {
+  "name": "펠미나",
+  "style": "☆4",
+  "key": null,
+  "group": 193,
+  "shared": false
+ },
+ "193": {
+  "name": "펠미나",
+  "style": "NS",
+  "key": "펠미나",
+  "group": 193,
+  "shared": true
+ },
+ "194": {
+  "name": "펠미나",
+  "style": "AS",
+  "key": "펠미나AS",
+  "group": 194,
+  "shared": false
+ },
+ "195": {
+  "name": "듀이",
+  "style": "☆4",
+  "key": null,
+  "group": 196,
+  "shared": false
+ },
+ "196": {
+  "name": "듀이",
+  "style": "NS",
+  "key": "듀이",
+  "group": 196,
+  "shared": true
+ },
+ "197": {
+  "name": "빨간 외투의 화염술사",
+  "style": "NS",
+  "key": "빨간 외투의 화염술사",
+  "group": 197,
+  "shared": false
+ },
+ "198": {
+  "name": "츠바메",
+  "style": "☆4",
+  "key": null,
+  "group": 199,
+  "shared": false
+ },
+ "199": {
+  "name": "츠바메",
+  "style": "NS",
+  "key": "츠바메",
+  "group": 199,
+  "shared": true
+ },
+ "200": {
+  "name": "츠바메",
+  "style": "AS",
+  "key": "츠바메AS",
+  "group": 200,
+  "shared": false
+ },
+ "201": {
+  "name": "러블리",
+  "style": "☆4",
+  "key": null,
+  "group": 202,
+  "shared": false
+ },
+ "202": {
+  "name": "러블리",
+  "style": "NS",
+  "key": "러블리",
+  "group": 202,
+  "shared": true
+ },
+ "203": {
+  "name": "하디",
+  "style": "☆4",
+  "key": null,
+  "group": 204,
+  "shared": false
+ },
+ "204": {
+  "name": "하디",
+  "style": "NS",
+  "key": "하디",
+  "group": 204,
+  "shared": true
+ },
+ "205": {
+  "name": "하디",
+  "style": "AS",
+  "key": "하디AS",
+  "group": 205,
+  "shared": false
+ },
+ "206": {
+  "name": "프라이",
+  "style": "☆4",
+  "key": null,
+  "group": 207,
+  "shared": false
+ },
+ "207": {
+  "name": "프라이",
+  "style": "NS",
+  "key": "프라이",
+  "group": 207,
+  "shared": true
+ },
+ "208": {
+  "name": "메이",
+  "style": "☆4",
+  "key": null,
+  "group": 209,
+  "shared": false
+ },
+ "209": {
+  "name": "메이",
+  "style": "NS",
+  "key": "메이",
+  "group": 209,
+  "shared": true
+ },
+ "210": {
+  "name": "유인",
+  "style": "☆4",
+  "key": null,
+  "group": 211,
+  "shared": false
+ },
+ "211": {
+  "name": "유인",
+  "style": "NS",
+  "key": "유인",
+  "group": 211,
+  "shared": true
+ },
+ "212": {
+  "name": "유인",
+  "style": "AS",
+  "key": "유인AS",
+  "group": 212,
+  "shared": false
+ },
+ "213": {
+  "name": "메리나",
+  "style": "☆4",
+  "key": null,
+  "group": 214,
+  "shared": false
+ },
+ "214": {
+  "name": "메리나",
+  "style": "NS",
+  "key": "메리나",
+  "group": 214,
+  "shared": true
+ },
+ "215": {
+  "name": "메리나",
+  "style": "AS",
+  "key": "메리나AS",
+  "group": 215,
+  "shared": false
+ },
+ "216": {
+  "name": "메리나",
+  "style": "ES",
+  "key": "메리나ES",
+  "group": 216,
+  "shared": false
+ },
+ "217": {
+  "name": "비아카",
+  "style": "☆4",
+  "key": null,
+  "group": 218,
+  "shared": false
+ },
+ "218": {
+  "name": "비아카",
+  "style": "NS",
+  "key": "비아카",
+  "group": 218,
+  "shared": true
+ },
+ "219": {
+  "name": "밍화",
+  "style": "☆4",
+  "key": null,
+  "group": 220,
+  "shared": false
+ },
+ "220": {
+  "name": "밍화",
+  "style": "NS",
+  "key": "밍화",
+  "group": 220,
+  "shared": true
+ },
+ "221": {
+  "name": "밍화",
+  "style": "AS",
+  "key": "밍화AS",
+  "group": 221,
+  "shared": false
+ },
+ "222": {
+  "name": "이프",
+  "style": "☆4",
+  "key": null,
+  "group": 223,
+  "shared": false
+ },
+ "223": {
+  "name": "이프",
+  "style": "NS",
+  "key": "이프",
+  "group": 223,
+  "shared": true
+ },
+ "224": {
+  "name": "히나기쿠",
+  "style": "☆4",
+  "key": null,
+  "group": 225,
+  "shared": false
+ },
+ "225": {
+  "name": "히나기쿠",
+  "style": "NS",
+  "key": "히나기쿠",
+  "group": 225,
+  "shared": true
+ },
+ "226": {
+  "name": "녹시스",
+  "style": "NS",
+  "key": "녹시스",
+  "group": 226,
+  "shared": false
+ },
+ "227": {
+  "name": "짚돌이",
+  "style": "NS",
+  "key": null,
+  "group": 227,
+  "shared": false
+ },
+ "228": {
+  "name": "브리아",
+  "style": "☆4",
+  "key": null,
+  "group": 229,
+  "shared": false
+ },
+ "229": {
+  "name": "브리아",
+  "style": "NS",
+  "key": "브리아",
+  "group": 229,
+  "shared": true
+ },
+ "230": {
+  "name": "스컬",
+  "style": "NS",
+  "key": "스컬",
+  "group": 230,
+  "shared": false
+ },
+ "231": {
+  "name": "바이올렛",
+  "style": "NS",
+  "key": "바이올렛",
+  "group": 231,
+  "shared": false
+ },
+ "232": {
+  "name": "조커",
+  "style": "☆4",
+  "key": null,
+  "group": 233,
+  "shared": false
+ },
+ "233": {
+  "name": "조커",
+  "style": "NS",
+  "key": "조커",
+  "group": 233,
+  "shared": true
+ },
+ "234": {
+  "name": "모르가나",
+  "style": "NS",
+  "key": "모르가나",
+  "group": 234,
+  "shared": false
+ },
+ "235": {
+  "name": "클레스",
+  "style": "☆4",
+  "key": null,
+  "group": 236,
+  "shared": false
+ },
+ "236": {
+  "name": "클레스",
+  "style": "NS",
+  "key": "클레스",
+  "group": 236,
+  "shared": true
+ },
+ "237": {
+  "name": "유리",
+  "style": "☆4",
+  "key": null,
+  "group": 238,
+  "shared": false
+ },
+ "238": {
+  "name": "유리",
+  "style": "NS",
+  "key": "유리",
+  "group": 238,
+  "shared": true
+ },
+ "239": {
+  "name": "미라",
+  "style": "☆4",
+  "key": null,
+  "group": 240,
+  "shared": false
+ },
+ "240": {
+  "name": "미라",
+  "style": "NS",
+  "key": "미라",
+  "group": 240,
+  "shared": true
+ },
+ "241": {
+  "name": "벨벳",
+  "style": "☆4",
+  "key": null,
+  "group": 242,
+  "shared": false
+ },
+ "242": {
+  "name": "벨벳",
+  "style": "NS",
+  "key": "벨벳",
+  "group": 242,
+  "shared": true
+ },
+ "243": {
+  "name": "세르주",
+  "style": "☆4",
+  "key": null,
+  "group": 244,
+  "shared": false
+ },
+ "244": {
+  "name": "세르주",
+  "style": "NS",
+  "key": "세르주",
+  "group": 244,
+  "shared": true
+ },
+ "245": {
+  "name": "키드",
+  "style": "☆4",
+  "key": null,
+  "group": 246,
+  "shared": false
+ },
+ "246": {
+  "name": "키드",
+  "style": "NS",
+  "key": "키드",
+  "group": 246,
+  "shared": true
+ },
+ "247": {
+  "name": "츠쿠요미",
+  "style": "☆4",
+  "key": null,
+  "group": 248,
+  "shared": false
+ },
+ "248": {
+  "name": "츠쿠요미",
+  "style": "NS",
+  "key": "츠쿠요미",
+  "group": 248,
+  "shared": true
+ },
+ "249": {
+  "name": "길드너",
+  "style": "☆4",
+  "key": null,
+  "group": 250,
+  "shared": false
+ },
+ "250": {
+  "name": "길드너",
+  "style": "NS",
+  "key": "길드너",
+  "group": 250,
+  "shared": true
+ },
+ "251": {
+  "name": "헬레나",
+  "style": "☆4",
+  "key": null,
+  "group": 252,
+  "shared": false
+ },
+ "252": {
+  "name": "헬레나",
+  "style": "NS",
+  "key": "헬레나",
+  "group": 252,
+  "shared": true
+ },
+ "253": {
+  "name": "알테나",
+  "style": "NS",
+  "key": "알테나",
+  "group": 253,
+  "shared": false
+ },
+ "254": {
+  "name": "알도",
+  "style": "☆4",
+  "key": null,
+  "group": 255,
+  "shared": false
+ },
+ "255": {
+  "name": "알도",
+  "style": "NS",
+  "key": "알도",
+  "group": 255,
+  "shared": true
+ },
+ "256": {
+  "name": "피네",
+  "style": "☆4",
+  "key": null,
+  "group": 257,
+  "shared": false
+ },
+ "257": {
+  "name": "피네",
+  "style": "NS",
+  "key": "피네",
+  "group": 257,
+  "shared": true
+ },
+ "258": {
+  "name": "사이러스",
+  "style": "☆4",
+  "key": null,
+  "group": 259,
+  "shared": false
+ },
+ "259": {
+  "name": "사이러스",
+  "style": "NS",
+  "key": "사이러스",
+  "group": 259,
+  "shared": true
+ },
+ "260": {
+  "name": "소피아",
+  "style": "☆4",
+  "key": null,
+  "group": 261,
+  "shared": false
+ },
+ "261": {
+  "name": "소피아",
+  "style": "NS",
+  "key": "소피아",
+  "group": 261,
+  "shared": true
+ },
+ "262": {
+  "name": "에이미",
+  "style": "☆4",
+  "key": null,
+  "group": 263,
+  "shared": false
+ },
+ "263": {
+  "name": "에이미",
+  "style": "NS",
+  "key": "에이미",
+  "group": 263,
+  "shared": true
+ },
+ "264": {
+  "name": "리이카",
+  "style": "☆4",
+  "key": null,
+  "group": 265,
+  "shared": false
+ },
+ "265": {
+  "name": "리이카",
+  "style": "NS",
+  "key": "리이카",
+  "group": 265,
+  "shared": true
+ },
+ "266": {
+  "name": "라디아스",
+  "style": "AS",
+  "key": "라디아스AS",
+  "group": 266,
+  "shared": false
+ },
+ "267": {
+  "name": "별이",
+  "style": "NS",
+  "key": "별이",
+  "group": 267,
+  "shared": false
+ },
+ "268": {
+  "name": "아자미",
+  "style": "AS",
+  "key": "아자미AS",
+  "group": 268,
+  "shared": false
+ },
+ "269": {
+  "name": "먹빛의 책사",
+  "style": "NS",
+  "key": "먹빛의 책사",
+  "group": 269,
+  "shared": false
+ },
+ "270": {
+  "name": "이프",
+  "style": "AS",
+  "key": "이프AS",
+  "group": 270,
+  "shared": false
+ },
+ "271": {
+  "name": "알마",
+  "style": "☆4",
+  "key": null,
+  "group": 272,
+  "shared": false
+ },
+ "272": {
+  "name": "알마",
+  "style": "NS",
+  "key": "알마",
+  "group": 272,
+  "shared": true
+ },
+ "273": {
+  "name": "레레",
+  "style": "☆4",
+  "key": null,
+  "group": 273,
+  "shared": false
+ },
+ "274": {
+  "name": "레레",
+  "style": "AS",
+  "key": "레레AS",
+  "group": 274,
+  "shared": false
+ },
+ "275": {
+  "name": "유키노",
+  "style": "AS",
+  "key": "유키노AS",
+  "group": 275,
+  "shared": false
+ },
+ "276": {
+  "name": "우쿠아지",
+  "style": "NS",
+  "key": "우쿠아지",
+  "group": 276,
+  "shared": false
+ },
+ "277": {
+  "name": "아이샤",
+  "style": "☆4",
+  "key": null,
+  "group": 278,
+  "shared": false
+ },
+ "278": {
+  "name": "아이샤",
+  "style": "NS",
+  "key": "아이샤",
+  "group": 278,
+  "shared": true
+ },
+ "279": {
+  "name": "소이라",
+  "style": "☆4",
+  "key": null,
+  "group": 279,
+  "shared": false
+ },
+ "280": {
+  "name": "소이라",
+  "style": "AS",
+  "key": "소이라AS",
+  "group": 280,
+  "shared": false
+ },
+ "281": {
+  "name": "클로드",
+  "style": "ES",
+  "key": "클로드ES",
+  "group": 281,
+  "shared": false
+ },
+ "282": {
+  "name": "신시아",
+  "style": "AS",
+  "key": "신시아AS",
+  "group": 282,
+  "shared": false
+ },
+ "283": {
+  "name": "비아카",
+  "style": "AS",
+  "key": "비아카AS",
+  "group": 283,
+  "shared": false
+ },
+ "284": {
+  "name": "네코코",
+  "style": "AS",
+  "key": "네코코AS",
+  "group": 284,
+  "shared": false
+ },
+ "285": {
+  "name": "노나",
+  "style": "☆4",
+  "key": null,
+  "group": 286,
+  "shared": false
+ },
+ "286": {
+  "name": "노나",
+  "style": "NS",
+  "key": "노나",
+  "group": 286,
+  "shared": true
+ },
+ "287": {
+  "name": "꽃피우는 공주 츠키하",
+  "style": "NS",
+  "key": "꽃피우는 공주",
+  "group": 287,
+  "shared": false
+ },
+ "288": {
+  "name": "미나르카",
+  "style": "☆4",
+  "key": null,
+  "group": 289,
+  "shared": false
+ },
+ "289": {
+  "name": "미나르카",
+  "style": "NS",
+  "key": "미나르카",
+  "group": 289,
+  "shared": true
+ },
+ "290": {
+  "name": "애쉬티어",
+  "style": "NS",
+  "key": "애쉬티어",
+  "group": 290,
+  "shared": false
+ },
+ "291": {
+  "name": "플람라피스",
+  "style": "AS",
+  "key": "플람라피스AS",
+  "group": 291,
+  "shared": false
+ },
+ "292": {
+  "name": "가람배럴",
+  "style": "AS",
+  "key": "가람배럴AS",
+  "group": 292,
+  "shared": false
+ },
+ "293": {
+  "name": "히이나",
+  "style": "AS",
+  "key": "히이나AS",
+  "group": 293,
+  "shared": false
+ },
+ "294": {
+  "name": "월화의 영애 히스메나",
+  "style": "NS",
+  "key": "월화의 영애",
+  "group": 294,
+  "shared": false
+ },
+ "295": {
+  "name": "로이드",
+  "style": "☆4",
+  "key": null,
+  "group": 296,
+  "shared": false
+ },
+ "296": {
+  "name": "로이드",
+  "style": "NS",
+  "key": "로이드",
+  "group": 296,
+  "shared": true
+ },
+ "297": {
+  "name": "콜레트",
+  "style": "☆4",
+  "key": null,
+  "group": 298,
+  "shared": false
+ },
+ "298": {
+  "name": "콜레트",
+  "style": "NS",
+  "key": "콜레트",
+  "group": 298,
+  "shared": true
+ },
+ "299": {
+  "name": "알펜",
+  "style": "☆4",
+  "key": null,
+  "group": 300,
+  "shared": false
+ },
+ "300": {
+  "name": "알펜",
+  "style": "NS",
+  "key": "알펜",
+  "group": 300,
+  "shared": true
+ },
+ "301": {
+  "name": "시온 (테일즈)",
+  "style": "☆4",
+  "key": null,
+  "group": 302,
+  "shared": false
+ },
+ "302": {
+  "name": "시온 (테일즈)",
+  "style": "NS",
+  "key": "시온(아이메리스)",
+  "group": 302,
+  "shared": true
+ },
+ "303": {
+  "name": "마리엘",
+  "style": "ES",
+  "key": "마리엘ES",
+  "group": 303,
+  "shared": false
+ },
+ "304": {
+  "name": "은주의 구미호 호오즈키",
+  "style": "NS",
+  "key": "은주의 구미호",
+  "group": 304,
+  "shared": false
+ },
+ "305": {
+  "name": "듀이",
+  "style": "AS",
+  "key": "듀이AS",
+  "group": 305,
+  "shared": false
+ },
+ "306": {
+  "name": "애니",
+  "style": "☆4",
+  "key": null,
+  "group": 307,
+  "shared": false
+ },
+ "307": {
+  "name": "애니",
+  "style": "NS",
+  "key": "애니",
+  "group": 307,
+  "shared": true
+ },
+ "308": {
+  "name": "야쿠모",
+  "style": "☆4",
+  "key": null,
+  "group": 309,
+  "shared": false
+ },
+ "309": {
+  "name": "야쿠모",
+  "style": "NS",
+  "key": "야쿠모",
+  "group": 309,
+  "shared": true
+ },
+ "310": {
+  "name": "셀리느",
+  "style": "AS",
+  "key": "셀리느AS",
+  "group": 310,
+  "shared": false
+ },
+ "311": {
+  "name": "잔영의 가인 섀넌",
+  "style": "NS",
+  "key": "잔영의 가인",
+  "group": 311,
+  "shared": false
+ },
+ "312": {
+  "name": "러블리",
+  "style": "AS",
+  "key": "러블리AS",
+  "group": 312,
+  "shared": false
+ },
+ "313": {
+  "name": "투바",
+  "style": "ES",
+  "key": "투바ES",
+  "group": 313,
+  "shared": false
+ },
+ "314": {
+  "name": "세스타",
+  "style": "☆4",
+  "key": null,
+  "group": 315,
+  "shared": false
+ },
+ "315": {
+  "name": "세스타",
+  "style": "NS",
+  "key": "세스타",
+  "group": 315,
+  "shared": true
+ },
+ "316": {
+  "name": "노나",
+  "style": "AS",
+  "key": "노나AS",
+  "group": 316,
+  "shared": false
+ },
+ "317": {
+  "name": "피치카",
+  "style": "AS",
+  "key": "피치카AS",
+  "group": 317,
+  "shared": false
+ },
+ "318": {
+  "name": "심홍의 사자 이루루",
+  "style": "NS",
+  "key": "심홍의 사자",
+  "group": 318,
+  "shared": false
+ },
+ "319": {
+  "name": "프레메아",
+  "style": "AS",
+  "key": "프레메아AS",
+  "group": 319,
+  "shared": false
+ },
+ "320": {
+  "name": "베네디트",
+  "style": "☆4",
+  "key": null,
+  "group": 321,
+  "shared": false
+ },
+ "321": {
+  "name": "베네디트",
+  "style": "NS",
+  "key": "베네디트",
+  "group": 321,
+  "shared": true
+ },
+ "322": {
+  "name": "엘실",
+  "style": "☆4",
+  "key": null,
+  "group": 323,
+  "shared": false
+ },
+ "323": {
+  "name": "엘실",
+  "style": "NS",
+  "key": "엘실",
+  "group": 323,
+  "shared": true
+ },
+ "324": {
+  "name": "펠미나",
+  "style": "ES",
+  "key": "펠미나ES",
+  "group": 324,
+  "shared": false
+ },
+ "325": {
+  "name": "녹시스",
+  "style": "AS",
+  "key": "녹시스AS",
+  "group": 325,
+  "shared": false
+ },
+ "326": {
+  "name": "멜로디",
+  "style": "AS",
+  "key": "멜로디AS",
+  "group": 326,
+  "shared": false
+ },
+ "327": {
+  "name": "꿈의 음유 시인 듀나리스",
+  "style": "NS",
+  "key": "꿈의 음유 시인",
+  "group": 327,
+  "shared": false
+ },
+ "328": {
+  "name": "파리사",
+  "style": "☆4",
+  "key": null,
+  "group": 328,
+  "shared": false
+ },
+ "329": {
+  "name": "파리사",
+  "style": "AS",
+  "key": "파리사AS",
+  "group": 329,
+  "shared": false
+ },
+ "330": {
+  "name": "캄라네쥬",
+  "style": "NS",
+  "key": "캄라녜쥬",
+  "group": 330,
+  "shared": false
+ },
+ "331": {
+  "name": "베레토",
+  "style": "☆4",
+  "key": null,
+  "group": 332,
+  "shared": false
+ },
+ "332": {
+  "name": "베레토",
+  "style": "NS",
+  "key": "베레토",
+  "group": 332,
+  "shared": true
+ },
+ "333": {
+  "name": "백자의 마인 밍화",
+  "style": "NS",
+  "key": "백자의 마인",
+  "group": 333,
+  "shared": false
+ },
+ "334": {
+  "name": "오를레아",
+  "style": "AS",
+  "key": "오를레아AS",
+  "group": 334,
+  "shared": false
+ },
+ "335": {
+  "name": "폼",
+  "style": "☆4",
+  "key": null,
+  "group": 335,
+  "shared": false
+ },
+ "336": {
+  "name": "폼",
+  "style": "AS",
+  "key": "폼AS",
+  "group": 336,
+  "shared": false
+ },
+ "337": {
+  "name": "세리에스",
+  "style": "☆4",
+  "key": null,
+  "group": 338,
+  "shared": false
+ },
+ "338": {
+  "name": "세리에스",
+  "style": "NS",
+  "key": "세리에스",
+  "group": 338,
+  "shared": true
+ },
+ "339": {
+  "name": "오보로",
+  "style": "☆4",
+  "key": null,
+  "group": 340,
+  "shared": false
+ },
+ "340": {
+  "name": "오보로",
+  "style": "NS",
+  "key": "오보로",
+  "group": 340,
+  "shared": true
+ },
+ "341": {
+  "name": "사이러스 (옥토패스)",
+  "style": "☆4",
+  "key": null,
+  "group": 342,
+  "shared": false
+ },
+ "342": {
+  "name": "사이러스 (옥토패스)",
+  "style": "NS",
+  "key": "사이러스(올브라이트)",
+  "group": 342,
+  "shared": true
+ },
+ "343": {
+  "name": "파르티티오",
+  "style": "☆4",
+  "key": null,
+  "group": 344,
+  "shared": false
+ },
+ "344": {
+  "name": "파르티티오",
+  "style": "NS",
+  "key": "파르티티오",
+  "group": 344,
+  "shared": true
+ },
+ "345": {
+  "name": "티티",
+  "style": "☆4",
+  "key": null,
+  "group": 346,
+  "shared": false
+ },
+ "346": {
+  "name": "티티",
+  "style": "NS",
+  "key": "티티",
+  "group": 346,
+  "shared": true
+ },
+ "347": {
+  "name": "웨네피카",
+  "style": "☆4",
+  "key": null,
+  "group": 348,
+  "shared": false
+ },
+ "348": {
+  "name": "웨네피카",
+  "style": "NS",
+  "key": "웨네피카",
+  "group": 348,
+  "shared": true
+ },
+ "349": {
+  "name": "알마",
+  "style": "AS",
+  "key": "알마AS",
+  "group": 349,
+  "shared": false
+ },
+ "350": {
+  "name": "틸릴",
+  "style": "ES",
+  "key": "틸릴ES",
+  "group": 350,
+  "shared": false
+ },
+ "351": {
+  "name": "국화의 검객 아카네",
+  "style": "NS",
+  "key": "국화의 검객",
+  "group": 351,
+  "shared": false
+ },
+ "352": {
+  "name": "멜피피아",
+  "style": "☆4",
+  "key": null,
+  "group": 353,
+  "shared": false
+ },
+ "353": {
+  "name": "멜피피아",
+  "style": "NS",
+  "key": "멜피피아",
+  "group": 353,
+  "shared": true
+ },
+ "354": {
+  "name": "류제",
+  "style": "☆4",
+  "key": null,
+  "group": 355,
+  "shared": false
+ },
+ "355": {
+  "name": "류제",
+  "style": "NS",
+  "key": "류제",
+  "group": 355,
+  "shared": true
+ },
+ "356": {
+  "name": "사잔카",
+  "style": "☆4",
+  "key": null,
+  "group": 357,
+  "shared": false
+ },
+ "357": {
+  "name": "사잔카",
+  "style": "NS",
+  "key": "사잔카",
+  "group": 357,
+  "shared": true
+ },
+ "358": {
+  "name": "이벨라",
+  "style": "AS",
+  "key": "이벨라AS",
+  "group": 358,
+  "shared": false
+ },
+ "359": {
+  "name": "히나기쿠",
+  "style": "AS",
+  "key": "히나기쿠AS",
+  "group": 359,
+  "shared": false
+ },
+ "360": {
+  "name": "쿠치나와",
+  "style": "☆4",
+  "key": null,
+  "group": 361,
+  "shared": false
+ },
+ "361": {
+  "name": "쿠치나와",
+  "style": "NS",
+  "key": "쿠치나와",
+  "group": 361,
+  "shared": true
+ },
+ "362": {
+  "name": "아나벨",
+  "style": "ES",
+  "key": "아나벨ES",
+  "group": 362,
+  "shared": false
+ },
+ "363": {
+  "name": "갤리어드",
+  "style": "☆4",
+  "key": null,
+  "group": 364,
+  "shared": false
+ },
+ "364": {
+  "name": "갤리어드",
+  "style": "NS",
+  "key": "갤리어드",
+  "group": 364,
+  "shared": true
+ },
+ "365": {
+  "name": "셴화",
+  "style": "☆4",
+  "key": null,
+  "group": 366,
+  "shared": false
+ },
+ "366": {
+  "name": "셴화",
+  "style": "NS",
+  "key": "셴화",
+  "group": 366,
+  "shared": true
+ },
+ "367": {
+  "name": "전영의 샛별 시엘",
+  "style": "NS",
+  "key": "전영의 샛별",
+  "group": 367,
+  "shared": false
+ },
+ "368": {
+  "name": "야쿠모",
+  "style": "AS",
+  "key": "야쿠모AS",
+  "group": 368,
+  "shared": false
+ },
+ "369": {
+  "name": "마츠리카",
+  "style": "☆4",
+  "key": null,
+  "group": 370,
+  "shared": false
+ },
+ "370": {
+  "name": "마츠리카",
+  "style": "NS",
+  "key": "마츠리카",
+  "group": 370,
+  "shared": true
+ },
+ "371": {
+  "name": "질퍼니",
+  "style": "☆4",
+  "key": null,
+  "group": 372,
+  "shared": false
+ },
+ "372": {
+  "name": "질퍼니",
+  "style": "NS",
+  "key": "질퍼니",
+  "group": 372,
+  "shared": true
+ },
+ "373": {
+  "name": "피네",
+  "style": "AS",
+  "key": "피네AS",
+  "group": 373,
+  "shared": false
+ },
+ "374": {
+  "name": "미나르카",
+  "style": "AS",
+  "key": "미나르카AS",
+  "group": 374,
+  "shared": false
+ },
+ "375": {
+  "name": "도회의 자객 렌리",
+  "style": "NS",
+  "key": "도회의 자객",
+  "group": 375,
+  "shared": false
+ },
+ "376": {
+  "name": "우츠하라",
+  "style": "☆4",
+  "key": null,
+  "group": 377,
+  "shared": false
+ },
+ "377": {
+  "name": "우츠하라",
+  "style": "NS",
+  "key": "우츠하라",
+  "group": 377,
+  "shared": true
+ },
+ "378": {
+  "name": "질버",
+  "style": "☆4",
+  "key": null,
+  "group": 378,
+  "shared": false
+ },
+ "379": {
+  "name": "질버",
+  "style": "AS",
+  "key": "질버AS",
+  "group": 379,
+  "shared": false
+ },
+ "380": {
+  "name": "쿄",
+  "style": "☆4",
+  "key": null,
+  "group": 381,
+  "shared": false
+ },
+ "381": {
+  "name": "쿄",
+  "style": "NS",
+  "key": "쿄",
+  "group": 381,
+  "shared": true
+ },
+ "382": {
+  "name": "테리",
+  "style": "☆4",
+  "key": null,
+  "group": 383,
+  "shared": false
+ },
+ "383": {
+  "name": "테리",
+  "style": "NS",
+  "key": "테리",
+  "group": 383,
+  "shared": true
+ },
+ "384": {
+  "name": "마이",
+  "style": "☆4",
+  "key": null,
+  "group": 385,
+  "shared": false
+ },
+ "385": {
+  "name": "마이",
+  "style": "NS",
+  "key": "마이",
+  "group": 385,
+  "shared": true
+ },
+ "386": {
+  "name": "쿨라",
+  "style": "☆4",
+  "key": null,
+  "group": 387,
+  "shared": false
+ },
+ "387": {
+  "name": "쿨라",
+  "style": "NS",
+  "key": "쿨라",
+  "group": 387,
+  "shared": true
+ },
+ "388": {
+  "name": "가시나무 저주의 여인 셰이네",
+  "style": "NS",
+  "key": "가시나무 저주의 여인",
+  "group": 388,
+  "shared": false
+ },
+ "389": {
+  "name": "링리",
+  "style": "☆4",
+  "key": null,
+  "group": 389,
+  "shared": false
+ },
+ "390": {
+  "name": "링리",
+  "style": "AS",
+  "key": "링리AS",
+  "group": 390,
+  "shared": false
+ },
+ "391": {
+  "name": "센야",
+  "style": "NS",
+  "key": "센야",
+  "group": 391,
+  "shared": false
+ },
+ "392": {
+  "name": "시구레",
+  "style": "ES",
+  "key": "시구레ES",
+  "group": 392,
+  "shared": false
+ },
+ "393": {
+  "name": "세스타",
+  "style": "AS",
+  "key": "세스타AS",
+  "group": 393,
+  "shared": false
+ },
+ "394": {
+  "name": "까마귀 밤의 밀정 츠바메",
+  "style": "NS",
+  "key": "까마귀 밤의 밀정",
+  "group": 394,
+  "shared": false
+ },
+ "395": {
+  "name": "루프스",
+  "style": "☆4",
+  "key": null,
+  "group": 395,
+  "shared": false
+ },
+ "396": {
+  "name": "루프스",
+  "style": "AS",
+  "key": "루프스AS",
+  "group": 396,
+  "shared": false
+ },
+ "397": {
+  "name": "이즈나",
+  "style": "☆4",
+  "key": null,
+  "group": 398,
+  "shared": false
+ },
+ "398": {
+  "name": "이즈나",
+  "style": "NS",
+  "key": "이즈나",
+  "group": 398,
+  "shared": true
+ },
+ "399": {
+  "name": "라이자",
+  "style": "☆4",
+  "key": null,
+  "group": 402,
+  "shared": false
+ },
+ "400": {
+  "name": "클라우디아",
+  "style": "☆4",
+  "key": null,
+  "group": 403,
+  "shared": false
+ },
+ "401": {
+  "name": "엠펠",
+  "style": "☆4",
+  "key": null,
+  "group": 404,
+  "shared": false
+ },
+ "402": {
+  "name": "라이자",
+  "style": "NS",
+  "key": "라이자",
+  "group": 402,
+  "shared": true
+ },
+ "403": {
+  "name": "클라우디아",
+  "style": "NS",
+  "key": "클라우디아",
+  "group": 403,
+  "shared": true
+ },
+ "404": {
+  "name": "엠펠",
+  "style": "NS",
+  "key": "엠펠",
+  "group": 404,
+  "shared": true
+ },
+ "405": {
+  "name": "이드",
+  "style": "☆4",
+  "key": null,
+  "group": 406,
+  "shared": false
+ },
+ "406": {
+  "name": "이드",
+  "style": "NS",
+  "key": "이드",
+  "group": 406,
+  "shared": true
+ },
+ "407": {
+  "name": "엘실",
+  "style": "AS",
+  "key": "엘실AS",
+  "group": 407,
+  "shared": false
+ },
+ "408": {
+  "name": "네코코",
+  "style": "ES",
+  "key": "네코코ES",
+  "group": 408,
+  "shared": false
+ },
+ "409": {
+  "name": "적막의 연기자 로키드",
+  "style": "NS",
+  "key": "적막의 연기자",
+  "group": 409,
+  "shared": false
+ },
+ "410": {
+  "name": "카구라메",
+  "style": "☆4",
+  "key": null,
+  "group": 411,
+  "shared": false
+ },
+ "411": {
+  "name": "카구라메",
+  "style": "NS",
+  "key": "카구라메",
+  "group": 411,
+  "shared": true
+ },
+ "412": {
+  "name": "쿨레르보",
+  "style": "☆4",
+  "key": null,
+  "group": 412,
+  "shared": false
+ },
+ "413": {
+  "name": "쿨레르보",
+  "style": "AS",
+  "key": "쿨레르보AS",
+  "group": 413,
+  "shared": false
+ },
+ "414": {
+  "name": "노놀드",
+  "style": "☆4",
+  "key": null,
+  "group": 415,
+  "shared": false
+ },
+ "415": {
+  "name": "노놀드",
+  "style": "NS",
+  "key": "노놀드",
+  "group": 415,
+  "shared": true
+ },
+ "416": {
+  "name": "빙무의 가희 유키노",
+  "style": "NS",
+  "key": "빙무의 가희",
+  "group": 416,
+  "shared": false
+ },
+ "417": {
+  "name": "코마치",
+  "style": "☆4",
+  "key": null,
+  "group": 417,
+  "shared": false
+ },
+ "418": {
+  "name": "코마치",
+  "style": "AS",
+  "key": "코마치AS",
+  "group": 418,
+  "shared": false
+ },
+ "419": {
+  "name": "센야",
+  "style": "AS",
+  "key": "센야AS",
+  "group": 419,
+  "shared": false
+ },
+ "420": {
+  "name": "먹빛의 책사",
+  "style": "AS",
+  "key": "먹빛의 책사AS",
+  "group": 420,
+  "shared": false
+ },
+ "421": {
+  "name": "니르야",
+  "style": "☆4",
+  "key": null,
+  "group": 422,
+  "shared": false
+ },
+ "422": {
+  "name": "니르야",
+  "style": "NS",
+  "key": "니르야",
+  "group": 422,
+  "shared": true
+ },
+ "423": {
+  "name": "시온",
+  "style": "ES",
+  "key": "시온ES",
+  "group": 423,
+  "shared": false
+ },
+ "424": {
+  "name": "알도",
+  "style": "AS",
+  "key": "알도AS",
+  "group": 424,
+  "shared": false
+ },
+ "425": {
+  "name": "베레토",
+  "style": "AS",
+  "key": "베레토AS",
+  "group": 425,
+  "shared": false
+ },
+ "426": {
+  "name": "빨간 외투의 화염술사",
+  "style": "AS",
+  "key": "빨간 외투의 화염술사AS",
+  "group": 426,
+  "shared": false
+ },
+ "427": {
+  "name": "의협의 사냥꾼 라클레어",
+  "style": "NS",
+  "key": "의협의 사냥꾼",
+  "group": 427,
+  "shared": false
+ },
+ "428": {
+  "name": "리나리아",
+  "style": "☆4",
+  "key": null,
+  "group": 429,
+  "shared": false
+ },
+ "429": {
+  "name": "리나리아",
+  "style": "NS",
+  "key": "리나리아",
+  "group": 429,
+  "shared": true
+ },
+ "430": {
+  "name": "푸른 빛의 낫잡이",
+  "style": "AS",
+  "key": "푸른 빛의 낫잡이AS",
+  "group": 430,
+  "shared": false
+ },
+ "431": {
+  "name": "아카네",
+  "style": "NS",
+  "key": "아카네",
+  "group": 431,
+  "shared": true
+ },
+ "432": {
+  "name": "붉은 소매의 행상인 시구레",
+  "style": "NS",
+  "key": "붉은 소매의 행상인",
+  "group": 432,
+  "shared": false
+ },
+ "433": {
+  "name": "레이븐",
+  "style": "☆4",
+  "key": null,
+  "group": 433,
+  "shared": false
+ },
+ "434": {
+  "name": "레이븐",
+  "style": "AS",
+  "key": "레이븐AS",
+  "group": 434,
+  "shared": false
+ },
+ "435": {
+  "name": "검은 옷의 칼잡이",
+  "style": "AS",
+  "key": "검은 옷의 칼잡이AS",
+  "group": 435,
+  "shared": false
+ },
+ "436": {
+  "name": "뮬루스",
+  "style": "ES",
+  "key": "뮬루스ES",
+  "group": 436,
+  "shared": false
+ },
+ "437": {
+  "name": "푸른색의 충신",
+  "style": "☆4",
+  "key": null,
+  "group": 438,
+  "shared": false
+ },
+ "438": {
+  "name": "푸른색의 충신",
+  "style": "NS",
+  "key": "푸른색의 충신",
+  "group": 438,
+  "shared": true
+ },
+ "439": {
+  "name": "니나",
+  "style": "☆4",
+  "key": null,
+  "group": 440,
+  "shared": false
+ },
+ "440": {
+  "name": "니나",
+  "style": "NS",
+  "key": "니나",
+  "group": 440,
+  "shared": true
+ },
+ "441": {
+  "name": "꿈의 음유 시인 듀나리스",
+  "style": "AS",
+  "key": "꿈의 음유 시인AS",
+  "group": 441,
+  "shared": false
+ },
+ "442": {
+  "name": "밀디",
+  "style": "☆4",
+  "key": null,
+  "group": 443,
+  "shared": false
+ },
+ "443": {
+  "name": "밀디",
+  "style": "NS",
+  "key": "밀디",
+  "group": 443,
+  "shared": true
+ },
+ "444": {
+  "name": "클러그혼",
+  "style": "☆4",
+  "key": null,
+  "group": 445,
+  "shared": false
+ },
+ "445": {
+  "name": "클러그혼",
+  "style": "NS",
+  "key": "클러그혼",
+  "group": 445,
+  "shared": true
+ },
+ "446": {
+  "name": "은빛을 휘감은 번개술사",
+  "style": "AS",
+  "key": "은빛을 휘감은 번개술사AS",
+  "group": 446,
+  "shared": false
+ },
+ "447": {
+  "name": "대거",
+  "style": "☆4",
+  "key": null,
+  "group": 448,
+  "shared": false
+ },
+ "448": {
+  "name": "대거",
+  "style": "NS",
+  "key": "가넷",
+  "group": 448,
+  "shared": true
+ },
+ "449": {
+  "name": "슈타이너",
+  "style": "☆4",
+  "key": null,
+  "group": 450,
+  "shared": false
+ },
+ "450": {
+  "name": "슈타이너",
+  "style": "NS",
+  "key": "슈타이너",
+  "group": 450,
+  "shared": true
+ },
+ "451": {
+  "name": "비비",
+  "style": "☆4",
+  "key": null,
+  "group": 452,
+  "shared": false
+ },
+ "452": {
+  "name": "비비",
+  "style": "NS",
+  "key": "비비",
+  "group": 452,
+  "shared": true
+ },
+ "453": {
+  "name": "지탄",
+  "style": "☆4",
+  "key": null,
+  "group": 454,
+  "shared": false
+ },
+ "454": {
+  "name": "지탄",
+  "style": "NS",
+  "key": "지탄",
+  "group": 454,
+  "shared": true
+ },
+ "455": {
+  "name": "베르단타",
+  "style": "☆4",
+  "key": null,
+  "group": 456,
+  "shared": false
+ },
+ "456": {
+  "name": "베르단타",
+  "style": "NS",
+  "key": "베르단타",
+  "group": 456,
+  "shared": true
+ },
+ "457": {
+  "name": "백자의 마인 밍화",
+  "style": "AS",
+  "key": "백자의 마인AS",
+  "group": 457,
+  "shared": false
+ },
+ "458": {
+  "name": "히스메나",
+  "style": "ES",
+  "key": "히스메나ES",
+  "group": 458,
+  "shared": false
+ },
+ "459": {
+  "name": "세리에스",
+  "style": "AS",
+  "key": "세리에스AS",
+  "group": 459,
+  "shared": false
+ },
+ "460": {
+  "name": "메릿",
+  "style": "☆4",
+  "key": null,
+  "group": 461,
+  "shared": false
+ },
+ "461": {
+  "name": "메릿",
+  "style": "NS",
+  "key": "메릿",
+  "group": 461,
+  "shared": true
+ },
+ "462": {
+  "name": "라비나",
+  "style": "☆4",
+  "key": null,
+  "group": 462,
+  "shared": false
+ },
+ "463": {
+  "name": "라비나",
+  "style": "AS",
+  "key": "라비나AS",
+  "group": 463,
+  "shared": false
+ },
+ "464": {
+  "name": "글렌",
+  "style": "☆4",
+  "key": null,
+  "group": 465,
+  "shared": false
+ },
+ "465": {
+  "name": "글렌",
+  "style": "NS",
+  "key": "글렌",
+  "group": 465,
+  "shared": true
+ },
+ "466": {
+  "name": "고답의 요묘 네코코",
+  "style": "NS",
+  "key": "고답의 오묘",
+  "group": 466,
+  "shared": false
+ },
+ "467": {
+  "name": "보라 의상의 창술사",
+  "style": "AS",
+  "key": "보라 의상의 창술사AS",
+  "group": 467,
+  "shared": false
+ },
+ "468": {
+  "name": "어둠 잠식의 몽마",
+  "style": "NS",
+  "key": "어둠 잠식의 몽마",
+  "group": 468,
+  "shared": false
+ },
+ "469": {
+  "name": "체리카",
+  "style": "NS",
+  "key": "체리카",
+  "group": 469,
+  "shared": false
+ },
+ "470": {
+  "name": "엘레노아",
+  "style": "☆4",
+  "key": null,
+  "group": 471,
+  "shared": false
+ },
+ "471": {
+  "name": "엘레노아",
+  "style": "NS",
+  "key": "엘레노아",
+  "group": 471,
+  "shared": true
+ },
+ "472": {
+  "name": "플람라피스",
+  "style": "ES",
+  "key": "플람라피스ES",
+  "group": 472,
+  "shared": false
+ },
+ "473": {
+  "name": "꽃피우는 공주 츠키하",
+  "style": "AS",
+  "key": "꽃피우는 공주AS",
+  "group": 473,
+  "shared": false
+ },
+ "474": {
+  "name": "루비",
+  "style": "NS",
+  "key": "루비",
+  "group": 474,
+  "shared": false
+ },
+ "475": {
+  "name": "쿠치나와",
+  "style": "AS",
+  "key": "쿠치나와AS",
+  "group": 475,
+  "shared": false
+ },
+ "476": {
+  "name": "멜피피아",
+  "style": "AS",
+  "key": "멜피피아AS",
+  "group": 476,
+  "shared": false
+ },
+ "477": {
+  "name": "로벨라",
+  "style": "☆4",
+  "key": null,
+  "group": 478,
+  "shared": false
+ },
+ "478": {
+  "name": "로벨라",
+  "style": "NS",
+  "key": "로벨라",
+  "group": 478,
+  "shared": true
+ },
+ "479": {
+  "name": "하보크",
+  "style": "☆4",
+  "key": null,
+  "group": 480,
+  "shared": false
+ },
+ "480": {
+  "name": "하보크",
+  "style": "NS",
+  "key": "하보크",
+  "group": 480,
+  "shared": true
+ },
+ "481": {
+  "name": "셴화",
+  "style": "AS",
+  "key": "셴화AS",
+  "group": 481,
+  "shared": false
+ },
+ "482": {
+  "name": "월화의 영애 히스메나",
+  "style": "AS",
+  "key": "월화의 영애AS",
+  "group": 482,
+  "shared": false
+ },
+ "483": {
+  "name": "에리나",
+  "style": "☆4",
+  "key": null,
+  "group": 483,
+  "shared": false
+ },
+ "484": {
+  "name": "에리나",
+  "style": "AS",
+  "key": "에리나AS",
+  "group": 484,
+  "shared": false
+ },
+ "485": {
+  "name": "테오도로스",
+  "style": "☆4",
+  "key": null,
+  "group": 486,
+  "shared": false
+ },
+ "486": {
+  "name": "테오도로스",
+  "style": "NS",
+  "key": "테오도로스",
+  "group": 486,
+  "shared": true
+ },
+ "487": {
+  "name": "번쩍번쩍 화가 멜로디",
+  "style": "NS",
+  "key": "번쩍번쩍 화가",
+  "group": 487,
+  "shared": false
+ },
+ "488": {
+  "name": "요르나",
+  "style": "☆4",
+  "key": null,
+  "group": 489,
+  "shared": false
+ },
+ "489": {
+  "name": "요르나",
+  "style": "NS",
+  "key": "요르나",
+  "group": 489,
+  "shared": true
+ },
+ "490": {
+  "name": "라뮤",
+  "style": "NS",
+  "key": "라뮤",
+  "group": 490,
+  "shared": false
+ },
+ "491": {
+  "name": "질퍼니",
+  "style": "AS",
+  "key": "질퍼니AS",
+  "group": 491,
+  "shared": false
+ },
+ "492": {
+  "name": "다르니스",
+  "style": "☆4",
+  "key": null,
+  "group": 492,
+  "shared": false
+ },
+ "493": {
+  "name": "다르니스",
+  "style": "AS",
+  "key": "다르니스AS",
+  "group": 493,
+  "shared": false
+ },
+ "494": {
+  "name": "스즈누이",
+  "style": "☆4",
+  "key": null,
+  "group": 495,
+  "shared": false
+ },
+ "495": {
+  "name": "스즈누이",
+  "style": "NS",
+  "key": "스즈누이",
+  "group": 495,
+  "shared": true
+ },
+ "496": {
+  "name": "은주의 구미호 호오즈키",
+  "style": "AS",
+  "key": null,
+  "group": 496,
+  "shared": false
+ },
+ "1000": {
+  "name": "마쿠마쿠",
+  "style": "☆4",
+  "key": null,
+  "group": 1000,
+  "shared": false
+ },
+ "1001": {
+  "name": "이오",
+  "style": "☆4",
+  "key": null,
+  "group": 1001,
+  "shared": false
+ },
+ "1003": {
+  "name": "큐카",
+  "style": "☆4",
+  "key": null,
+  "group": 1003,
+  "shared": false
+ },
+ "1006": {
+  "name": "사모라",
+  "style": "☆4",
+  "key": null,
+  "group": 1006,
+  "shared": false
+ },
+ "1008": {
+  "name": "데니",
+  "style": "☆4",
+  "key": null,
+  "group": 1008,
+  "shared": false
+ },
+ "1009": {
+  "name": "네로",
+  "style": "☆4",
+  "key": null,
+  "group": 1009,
+  "shared": false
+ },
+ "1011": {
+  "name": "노포우족",
+  "style": "☆4",
+  "key": null,
+  "group": 1011,
+  "shared": false
+ },
+ "1012": {
+  "name": "노마르",
+  "style": "☆4",
+  "key": null,
+  "group": 1012,
+  "shared": false
+ },
+ "1013": {
+  "name": "브리노",
+  "style": "☆4",
+  "key": null,
+  "group": 1013,
+  "shared": false
+ },
+ "1014": {
+  "name": "뮤론",
+  "style": "☆4",
+  "key": null,
+  "group": 1014,
+  "shared": false
+ },
+ "1015": {
+  "name": "미란다",
+  "style": "☆4",
+  "key": null,
+  "group": 1015,
+  "shared": false
+ },
+ "1016": {
+  "name": "야즈키",
+  "style": "☆4",
+  "key": null,
+  "group": 1016,
+  "shared": false
+ }
+}
