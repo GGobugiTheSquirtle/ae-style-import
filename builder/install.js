@@ -15,9 +15,9 @@ function insert(html,anchor,prefix) {
   return html.slice(0,at)+prefix+'\n'+html.slice(at);
 }
 export async function patchBuilder(html) {
-  const [grid,match,meta,bits,styles,panel,logic,css]=await Promise.all([
+  const [grid,match,meta,bits,styles,panel,logic,css,importer]=await Promise.all([
     read('../lib/grid.js'),read('../lib/match.js'),read('../data/fingerprints.json'),
-    read('../data/fingerprints.bin',true),read('../data/styles.json'),read('panel.html'),read('panel.js'),read('panel.css')
+    read('../data/fingerprints.bin',true),read('../data/styles.json'),read('panel.html'),read('panel.js'),read('panel.css'),read('../lib/import.js')
   ]);
   const worker=grid.replace(/^export \{[^\n]+\};?$/gm,'')+
     match.replace(/^import [^\n]+$/gm,'').replace(/^export /gm,'')+
@@ -33,14 +33,21 @@ export async function patchBuilder(html) {
       }
       postMessage({type:'done'});
     };`;
+  const choice=importer.slice(importer.indexOf('function screenshotChoice('),importer.indexOf('export function fromCells('));
+  const panelCode=logic.replace('__CATALOG__',()=>styles).replace('__SCREENSHOT_CHOICE__',()=>choice);
   const tag='<script type="text/plain" id="portraitWorker">';
   if(html.includes(tag)&&html.includes('id="aeImport"')) {
     const start=html.indexOf(tag)+tag.length, end=html.indexOf('</script>',start);
     if(end<0) throw Error('판독기 영역이 손상되어 있습니다.');
-    return html.slice(0,start)+worker+html.slice(end);
+    const at=html.indexOf('// 2026-11-28  보유 캐릭터 창의 AE Check'), tail=html.indexOf('\n})();',at);
+    if(at<end || tail<at)throw Error('기존 보유 목록 연동 코드를 찾지 못했습니다.');
+    const result=html.slice(0,start)+worker+html.slice(end,at)+panelCode.trimEnd()+html.slice(tail+'\n})();'.length);
+    const begin=result.indexOf('<details id="aeImport">'),finish=result.indexOf('</details>',begin);
+    if(begin<0||finish<begin)throw Error('가져오기 창을 찾지 못했습니다.');
+    return result.slice(0,begin)+panel.trimEnd()+result.slice(finish+'</details>'.length);
   }
   let out=insert(html,'  <div class="own-count" data-owncount=',panel);
   out=insert(out,'.modal-card.own-card {',css);
-  out=insert(out,"$('ownOpen').addEventListener('click', () => ownOpen());",logic.replace('__CATALOG__',()=>styles));
+  out=insert(out,"$('ownOpen').addEventListener('click', () => ownOpen());",panelCode);
   return insert(out,'<div id="ownModal"',tag+worker+'</script>');
 }

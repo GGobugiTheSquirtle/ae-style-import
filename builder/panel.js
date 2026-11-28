@@ -1,6 +1,7 @@
 // 2026-11-28  보유 캐릭터 창의 AE Check 저장 데이터 및 스타일 기록 가져오기
 (() => {
   const catalog = __CATALOG__;
+  __SCREENSHOT_CHOICE__
   const panel = document.getElementById('aeImport');
   const get = id => panel.querySelector('#' + id);
   const message = get('aeImportStatus'), review = get('aeReview'), apply = get('aeMerge');
@@ -118,17 +119,16 @@
             const id = Number(cell.id.slice(4)), c = catalog[id];
             const place = files[data.i].name + ' ' + (cell.row + 1) + '행 ' + (cell.col + 1) + '열';
             if (cell.status === 'none' || !c?.key) { missing++; skipped.push(place + ' (' + (cell.status === 'none' ? '판독 불가' : c?.name || '미수록') + ')'); continue; }
-            const reasons = [];
-            if (cell.status === 'ask') reasons.push('초상화 확인');
-            if (c.shared) reasons.push('★5 노멀 보유 확인');
-            if (reasons.length) uncertain++;
-            propose(id, false, !reasons.length, place + (reasons.length ? ' · ' + reasons.join(' · ') : ''));
+            const choice = screenshotChoice(cell,c);
+            if (!choice) { missing++; skipped.push(place+' (Lv 상한 '+cell.cap+')'); continue; }
+            if (!choice.checked) uncertain++;
+            propose(id,choice.sa && !!CH_BY.get(c.key).sa,choice.checked,place+(choice.reason?' · '+choice.reason:''));
           }
         } else if (data.type === 'fail') {
           skipped.push(files[data.i].name + ' (이미지를 읽지 못했습니다)');
         } else if (data.type === 'done') {
           stopWorker();
-          preview('스타일 후보 ' + rows.size + '개 · 직접 확인 ' + uncertain + '칸 · 미보유 ' + dim + '칸 · 미판독/미수록 ' + missing + '칸', skipped);
+          preview('스타일 후보 ' + rows.size + '개 · 직접 확인 ' + uncertain + '칸 · 미보유 ' + dim + '칸 · 미판독·미수록·★5 미만 ' + missing + '칸', skipped);
         }
       };
       worker.onerror = () => { if (job === generation) { reset(); message.textContent = '판독을 마치지 못했습니다. Chrome 또는 Edge에서 다시 열어 주세요.'; } };

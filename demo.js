@@ -60,7 +60,7 @@ function render(entries,message) {
   choices=new Map();
   for(const row of entries) {
     const prev=choices.get(row.id);
-    if(prev){prev.checked ||= row.checked;prev.sa ||= row.sa;if(row.checked)prev.reason='';}
+    if(prev){prev.checked ||= row.checked;prev.sa ||= row.sa;if(row.checked)prev.reason=row.reason||'';}
     else choices.set(row.id,{...row});
   }
   const fragment=document.createDocumentFragment();
@@ -97,7 +97,7 @@ async function readPhotos(source) {
       const {rows,skipped}=fromCells(cells,styles);
       entries.push(...rows.map(r=>({...r,place:(files.length>1?(i+1)+'번 사진 · ':'')+(r.row+1)+'행 '+(r.col+1)+'열'})));dim+=cells.filter(c=>!c.owned).length;miss+=skipped.length;
     }
-    if(job===generation){el('photoStatus').textContent=files.length+'장 판독 완료 · 아래에서 스타일을 확인하세요.';render(entries,files.length+'장 · '+((performance.now()-start)/1000).toFixed(2)+'초 · 미보유 '+dim+'칸 · 미판독 또는 빌더 미수록 '+miss+'칸. 초상화와 ★5 여부를 확인하고 반영하세요.');}
+    if(job===generation){el('photoStatus').textContent=files.length+'장 판독 완료 · 아래에서 스타일을 확인하세요.';render(entries,files.length+'장 · '+((performance.now()-start)/1000).toFixed(2)+'초 · 미보유 '+dim+'칸 · 미판독·미수록·★5 미만 '+miss+'칸. 초상화와 ★5 여부를 확인하고 반영하세요.');}
   }catch(e){if(job===generation)progress('판독 실패 · '+e.message);}
   finally{if(job===generation)el('stop').hidden=true;}
 }
