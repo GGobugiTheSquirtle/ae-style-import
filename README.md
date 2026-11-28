@@ -1,5 +1,7 @@
 # 스크린샷으로 AE Check JSON 만들기
 
+**어나더에덴 빌더 제작자는 이명진님입니다.** 이 저장소에서는 이명진님의 빌더에 스타일 스크린샷과 AE Check JSON으로 보유 캐릭터를 가져오는 기능을 추가했습니다. [이명진님의 원본 빌더](https://claude.ai/artifact/YXiENF2bzzCn5SULWJpjTC)
+
 **[변환기 열기](https://ggobugithesquirtle.github.io/ae-style-import/)**
 
 게임에서 **메뉴 → 기록 → 스타일** 화면을 찍고 변환기에 올리세요. 여러 장을 함께 선택할 수 있습니다. 판독이 끝나면 **복사**를 눌러 AE Check 설정의 **데이터 저장 & 불러오기**에 붙여넣거나 **파일 저장**으로 JSON을 내려받으세요. 이미지는 기기에서 읽습니다.
@@ -57,4 +59,4 @@ reader.close();
 
 캐릭터 ID·스타일 구분은 [AE Check](https://aecheck.com/)를 따릅니다. 그리드 검출과 예시 이미지는 [앞서 공개한 판독 코드와 시험 자료](https://github.com/BeaverHouse/aecheck-front/issues/79#issuecomment-7137524663)에서 가져왔습니다. 예시 화면의 왼쪽 패널은 가렸습니다.
 
-이 저장소의 연동 코드에는 [MIT 라이선스](LICENSE)를 적용합니다. 게임 이미지와 캐릭터의 권리는 각 권리자에게 있습니다.
+이 저장소에서 추가한 가져오기 코드에는 [MIT 라이선스](LICENSE)를 적용합니다. 빌더 원작은 이명진님, 계산 공식과 장비 데이터는 딩님의 자료입니다. 게임 이미지와 캐릭터의 권리는 각 권리자에게 있습니다.

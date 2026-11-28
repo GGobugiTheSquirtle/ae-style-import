@@ -11,6 +11,10 @@ const original = await readFile(input, 'utf8');
 // A saved artifact can contain a session-specific host script outside the builder.
 const standalone = original.replace(/<script\b[^>]*\bsrc=["']https:\/\/[\w-]+\.frame\.claudeusercontent\.com\/[^"']+["'][^>]*>\s*<\/script>/gi, '');
 const assets = new URL('../builder/', import.meta.url);
-const html = await patchBuilder(standalone, (path, binary) =>
+const sourceCredit = '<span class="sub">계산 공식·장비 데이터 출처';
+const author = '<a href="https://claude.ai/artifact/YXiENF2bzzCn5SULWJpjTC" target="_blank" rel="noopener noreferrer">빌더 제작 · 이명진</a>';
+if (!standalone.includes(sourceCredit) && !standalone.includes(author)) throw Error('빌더 상단의 출처 표기를 확인해 주세요.');
+const credited = standalone.replace(sourceCredit, '<span class="sub">' + author + ' · 계산 공식·장비 데이터 출처');
+const html = await patchBuilder(credited, (path, binary) =>
   readFile(new URL(path, assets), binary ? undefined : 'utf8'));
 await writeFile(output, html);
