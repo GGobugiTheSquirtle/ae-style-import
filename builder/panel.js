@@ -5,7 +5,7 @@
   const panel = document.getElementById('aeImport');
   const get = id => panel.querySelector('#' + id);
   const message = get('aeImportStatus'), review = get('aeReview'), apply = get('aeMerge');
-  const paste = get('aeText'), photos = get('aeImages'), jsonFile = get('aeJsonFile');
+  const paste = get('aeText'), photos = get('aeImages');
   const stop = get('aeStop');
   let rows = new Map(), worker = null, generation = 0;
 
@@ -81,14 +81,9 @@
       message.textContent = 'AE Check 설정에서 복사한 JSON을 넣어 주세요. 보유 목록(inven)은 숫자 배열이어야 합니다.';
     }
   }
-  get('aeParse').onclick = () => readJSON(paste.value);
-  paste.oninput = () => { reset(); message.textContent = ''; };
-  jsonFile.onchange = async () => {
-    const file = jsonFile.files[0]; if (!file) return;
-    reset(); const job = generation;
-    jsonFile.value = '';
-    try { const text = await file.text(); if (generation === job) readJSON(text); }
-    catch { if (generation === job) message.textContent = 'JSON 파일을 읽지 못했습니다.'; }
+  paste.oninput = () => {
+    if (paste.value.trim()) readJSON(paste.value);
+    else { reset(); message.textContent = ''; }
   };
   function cancel() {
     reset();
@@ -101,6 +96,7 @@
     const files = Array.from(photos.files);
     photos.value = '';
     if (!files.length) return;
+    paste.value = '';
     reset();
     const job = generation;
     let dim = 0, missing = 0, uncertain = 0;
